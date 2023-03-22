@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>骰子</title>
+</head>
+<body>
+  <div class="dices">
+    <img id="firstImg" src="images/1.png">
+    <img src="images/2.png">
+    <img src="images/3.png">
+    <img src="images/4.png">
+    <img src="images/5.png">
+    <img src="images/6.png">
+  </div>
+  <div class="start">
+    <img id="btnStart" src="images/start.png">
+  </div>
+</body>
+ <script>
+  
+  // 获取开始按钮对象
+  var btnStart = document.getElementById("btnStart");
+  //添加开始按钮的单击事件
+
+  // var num = 1;
+  btnStart.onclick = function() {
+    // var imgSrc1 = "images/1.png";
+    // var imgSrc2 = "images/2.png";
+    // var imgSrc3 = "images/3.png";
+  //  获取第一个骰子img对象
+  // var firstImg = document.getElementById("firstImg"); 
+  var imgDivs = document.getElementsByClassName("dices");
+  var imgDiv = imgDivs[0];
+  var imgs = (imgDiv).getElementsByTagName("img");
+  // var imgs = document.getElementsByTagName("img");
+  var img = imgs[0];
+  // alert(imgs.length)
+  // var curSrc = firstImg.src;
+  // for (let index = 0; index < imgs.length; index++) {
+  //   const element = imgs[index];
+  //   alert(element.src);
+    
+  // }
+  for (index = 0; index<7;index++) {
+    imgs[index].src = "images/1.png";
+    // alert(element.src);
+    
+  }
+  // for (var index = 0; index < 7; index++) {
+  //   firstImg.src = "images/" + index + ".png";
+  
+  // }
+
+  // num = (num % 6) + 1;
+  // firstImg.src = "images/" + num +".png";
+
+  // switch (num) {
+  //   case 1:
+  //     firstImg.src = "images/2.png";
+  //     break;
+  //     case 2:
+  //     firstImg.src = "images/3.png";
+  //     break;
+  //     case 3:
+  //     firstImg.src = "images/4.png";
+  //     break;
+  //     case 4:
+  //     firstImg.src = "images/5.png";
+  //     break;
+  //     case 5:
+  //     firstImg.src = "images/6.png";
+  //     break;
+  //     case 6:
+  //     firstImg.src = "images/1.png";
+  //     break;
+  //   }
+  //   num++;
+  //   if (num == 7){
+  //      num = 1;  
+  //   }
+
+  // if (curSrc.includes(imgSrc1)) {
+  //    firstImg.src = imgSrc2;
+  // }
+  // else if (curSrc.includes(imgSrc2)) {
+  //     firstImg.src = imgSrc3;
+  //   }
+  //   else{
+  //     firstImg.src = imgSrc1;
+  //   }
+  }
+ </script>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Roll the Dice!</title>
+    <style>
+      body {
+        background-color: red;
+      }
+      #dice {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 300px;
+      }
+      #dice img {
+        margin: 0 10px;
+      }
+      #roll-button {
+        display: block;
+        margin: 0 auto;
+        padding: 10px 20px;
+        font-size: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="dice">
+      <img src="images/1.png" alt="Dice 1" id="dice1">
+      <img src="images/2.png" alt="Dice 2" id="dice2">
+      <img src="images/3.png" alt="Dice 3" id="dice3">
+      <img src="images/4.png" alt="Dice 4" id="dice4">
+      <img src="images/5.png" alt="Dice 5" id="dice5">
+      <img src="images/6.png" alt="Dice 6" id="dice6">
+    </div>
+    <button id="roll-button" onclick="rollDice()">Roll the Dice!</button>
+    <script>
+      function rollDice() {
+        var dice1 = Math.floor(Math.random() * 6) + 1;
+        var dice2 = Math.floor(Math.random() * 6) + 1;
+        var dice3 = Math.floor(Math.random() * 6) + 1;
+        var dice4 = Math.floor(Math.random() * 6) + 1;
+        var dice5 = Math.floor(Math.random() * 6) + 1;
+        var dice6 = Math.floor(Math.random() * 6) + 1;
+        document.getElementById("dice1").src = "dice" + dice1 + ".png";
+        document.getElementById("dice2").src = "dice" + dice2 + ".png";
+        document.getElementById("dice3").src = "dice" + dice3 + ".png";
+        document.getElementById("dice4").src = "dice" + dice4 + ".png";
+        document.getElementById("dice5").src = "dice" + dice5 + ".png";
+        document.getElementById("dice6").src = "dice" + dice6 + ".png";
+        alert("You rolled " + dice1 + ", " + dice2 + ", " + dice3 + ", " + dice4 + ", " + dice5 + ", " + dice6 + "!");
+      }
+    </script>
+  </body>
+</html>

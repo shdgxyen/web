@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        .main{
+            width: 60%;
+            border: 1px solid blue;
+            height: 1000px;
+            margin: 0 auto
+        }
+        .test_border{
+            border: 1px solid #ff0000;
+        }
+        .test_border2{
+            border: 1px solid green;
+        }
+        /* 头部样式 */
+        .header{
+            width: 100%;
+            height: 100px;     
+        }
+        .header img i{
+            margin-top: 20px;
+        }
+        .header p{
+            float: right;
+            margin-top: 20px;
+        }
+        /* 介绍板块样式 */
+        .introduce{
+            width: 100%;
+            height: 470px;
+        }
+        .introduce_left{
+            width: 65%;
+            height: 100%;
+            float: left;
+        }
+        .introduce_right{
+            width: 35%;
+            height: 100%;
+            float: left;
+        }
+        .introduce img{
+            width: 35%;
+            height: 95%;
+            margin-top: 8px;
+            margin-left: 15px;
+        }
+        .introduce_right.title{
+            text-align: center;
+        }
+        .introduce_right.title span{
+            font-size: 30px;
+            color: orange;
+            font-weight: 900;
+        }
+        .introduce_right .info{
+            margin-top: 20px;
+        }
+        .introduce img{
+            width: 95%;
+            height: 450px;
+        }
+        /* 推荐板块样式 */
+        .recommend{
+            width: 100%;
+            height: 800px;
+        }
+        .recommend-child-1{
+            width: 100%;
+            height: 15%;
+        }
+        .recommend-child-2{
+            width: 100%;
+            height: 20%;
+        }
+        .recommend-child-3{
+            width: 100%;
+            height: 65%;
+        }
+        .recommend img{
+            width: 97%;
+            height: 97%;
+            margin-top: 10px;
+            margin-left: 10px;
+        }
+        /* 评论板块样式 */
+        .comment{
+            width: 100%;
+            height: 800px;
+        }
+        .comment-child-1{
+            width: 100%;
+            height: 10%;
+        }
+        .comment-child-2{
+            width: 100%;
+            height: 30%;
+        }
+        /* 页尾样式 */
+        .end{
+            width: 100%;
+            height: 150px;
+        }
+    </style>
+    <title>说旅游</title>
+</head>
+<body>
+    <!-------------------- 主页面 begin------------------------------------------------------------------------ -->
+    <div class="main">
+        <!-- 页头 bigin -->
+        <div class="header test_border">
+            <img src="images/logo.png">
+            <p>旅游首页&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;登录&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;注册&nbsp;&nbsp;&nbsp;</p>
+        </div>
+        <!-- 页头 end -->
+        <!-- 介绍板块 begin -->
+        <div class="introduce test_border">
+            <div class="introduce_left test_border2">
+                <img src="images/banner1.jpg">
+            </div>
+            <div class="introduce_right test_border2">
+                <p class="title">
+                    <span>说</span>
+                    <span style="font-size: 40px">旅</span>
+                    <span>游</span>
+                </p>
+                <p class="info">伊露岛位于马尔代夫北部环樵-诺鲁环礁中，它是一座拥有醉人景色和浪漫气氛的小岛</p>
+                <p class="info">最佳旅游时间：
+                    <strong><ins><em><font color="green">1月-12月</font></em></ins></strong>
+                    热带海洋气候，全年适合旅游</p>
+                    <strong><ins><em><font color="green">12月-次年4月可避开高峰</font></em></ins></strong>
+                <p class="info">伊露岛沙滩屋的构造很独特，彻底的南亚风情</p>
+            </div>
+
+        </div>
+        <!-- 介绍板块 end -->
+        <!-- 推荐板块 begin -->
+        <div class="recommend test_border">
+            <div class="recommend-child-1 test_border2"></div>
+            <div class="recommend-child-2 test_border2"></div>
+            <div class="recommend-child-3 test_border2">
+                <img src="images/banner2.jpg">
+            </div>
+        </div>
+        <!-- 推荐板块 end -->
+        <!-- 评论板块 begin -->
+        <div class="comment test_border">
+            <div class="comment-child-1 test_border2">
+                <img src="images/icon.gif">
+            </div>
+            <div class="comment-child-2 test_border2">
+                <img src="images/person1.jpg">
+            </div>
+            <div class="comment-child-3 test_border2">
+                <img src="images/person2.jpg">
+            </div>
+            <div class="comment-child-4 test_border2">
+                <img src="images/person3.jpg">
+            </div>
+        </div>
+        <!-- 评论板块 end -->
+        <!-- 页尾 begin -->
+        <div class="end test_border"></div>
+        <!-- 页尾end -->
+    </div>
+    <!-- 主页面 end -->
+   
+</body>
+</html>

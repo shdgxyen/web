@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>My Webpage</title>
+	<style>
+		.container {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			height: 100%;
+			width: 100%;
+			padding: 0;
+			margin: 0;
+			box-sizing: border-box;
+		}
+		.box {
+			border: 2px solid black;
+			box-sizing: border-box;
+		}
+		.box1 {
+			height: 1254px;
+			width: 1960px;
+		}
+		.box2, .box4 {
+			height: 176px;
+			width: 1960px;
+		}
+		.box3 {
+			height: 240px;
+			width: 1960px;
+			display: flex;
+			justify-content: space-between;
+			
+		}
+		.image-container {
+    		display: flex;
+    		flex-direction: column;
+    		
+  		}
+  
+  		.image-container img {
+    		width: 100%;
+    		height: 100%;
+    		object-fit: cover;
+  		}
+  
+ 		 .image-container p {
+    		margin: 0;
+    	
+  		}
+		.box5{
+			height: 884px;
+			width: 1960px;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+		}
+		.box3 img {
+			width: 588px;
+			height: 240px;
+			margin-right: 10px;
+		}
+		img {
+			width: 100%;
+			height: 100%;
+			object-fit: contain;
+		}
+		#footer{
+			width: 100%;
+			height: 80px;
+			background: url(images/footer_bg.jpg) repeat-x;
+			color: #fff;
+			text-align: center;
+			line-height: 80px;
+		}
+
+	</style>
+</head>
+<body>
+	<div class="container">
+		<div class="box box1">
+			<img src="images/bg.jpg">
+		</div>
+		<div class="box box2">
+			<img src="images/dongtai.jpg">
+		</div>
+		<div class="box box3">
+			<div class="image-container">
+				<img src="images/news1.jpg">
+				<p><h1></h1><h3></h3></p>
+			</div>
+			<div class="image-container">
+				<img src="images/news2.jpg">
+				<p><h1></h1><h3></h3></p>
+			</div>
+			<div class="image-container">
+				<img src="images/news3.jpg">
+				<p><h1></h1><h3></h3></p>
+			</div>
+		</div>
+		<div class="box box4">
+			
+		</div>
+		<div class="box box5">
+			<img src="images/xinshang.jpg" alt="Random Image">
+		</div>
+	</div>
+	<div id="footer">儿童摄影网版权所有2018-2028&nbsp;&nbsp;京ICP备09001234号&nbsp;&nbsp;京公网安备43349527287</div>
+</body>
+</html>

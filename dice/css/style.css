@@ -1,0 +1,18 @@
+html {
+  background-color: red;
+}
+.dices {
+  text-align: center;
+  margin-top: 20px;
+}
+.dices img {
+  margin-right: 80px;
+  width: 10%;
+}
+.start {
+  text-align: center;
+  margin-top: 50px;
+}
+.start img {
+  width: 20%;
+}
